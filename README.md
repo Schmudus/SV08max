@@ -10,11 +10,10 @@ Find documentation in the Documents branch
 - Meanwell 350-36 (36V) power supply with TMC5160T pro for X and Y axis
 - TMC5160T for all axes
 - Bondtech INDX with 6 nozzles
+- Dismantled feeder
 <br/><br/>
 ## Firmware:
 - Kalico: actual not bleeding edge v2 because of INDX (https://github.com/KalicoCrew/kalico)
-- beacon scanner (https://beacon3d.com/)
-- Feeder dismantled
 <br/><br/>
 - Thanks to Vladimir Vukicevic (https://github.com/vvuk) for figuring out how to flash the Sovol boards.
 - This backup is provided by [Klipper-Backup](https://github.com/Staubgeborener/Klipper-Backup).<br/>
